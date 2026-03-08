@@ -1,0 +1,9 @@
+enabled: true
+dropdown:
+  enabled: false
+streams:
+  schemes:
+    theme:
+      type: ReadOnlyStream
+      paths:
+        - user/themes/lens

@@ -1,0 +1,8 @@
+2026-03-08T03:00:07+01:00
+>>>>>>>>>>>>>>>>>>>>>>>>>
+Cleared:  /app/www/public/cache/twig/*
+Cleared:  /app/www/public/cache/doctrine/*
+Cleared:  /app/www/public/cache/compiled/*
+Cleared:  /app/www/public/assets/*
+
+Touched: /app/www/public/user/config/system.yaml

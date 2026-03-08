@@ -1,0 +1,29 @@
+<section id="footer" class="section bg-gray">
+    <section class="container {{ grid_size }} text-center">
+
+
+        {# Información de Copyright y marca personal #}
+        <div class="footer-content">
+            <p>
+                <strong>Antonio Tirado Peña</strong> |
+                <span class="hide-sm">Director de TI & Estrategia</span>
+            </p>
+        </div>
+
+
+        
+        {# Bloque de Redes Sociales #}
+        <div class="social-footer-icons mb-2">
+            {# Llamada al plugin social-media-links #}
+	    {% include 'partials/socialmedia.html.twig' %}
+        </div>
+
+        <hr>
+        <div class="footer-content">
+            <p class="text-tiny">
+                &copy; {{ "now"|date("Y") }} — , Jaén.
+            </p>
+        </div>
+
+    </section>
+</section>

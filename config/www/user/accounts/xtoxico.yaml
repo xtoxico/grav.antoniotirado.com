@@ -1,0 +1,11 @@
+state: enabled
+email: xtoxico@gmail.com
+fullname: 'Antonio Tirado'
+title: root
+access:
+  admin:
+    login: true
+    super: true
+  site:
+    login: true
+hashed_password: $2y$10$hlc9CozyBWPZh1OUgD8.9uxb0t7DOV10kLwE.ik2WQoyJsYCo8NJa

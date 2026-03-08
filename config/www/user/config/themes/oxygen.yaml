@@ -1,0 +1,6 @@
+enabled: true
+index: true
+sitetitle: true
+sitetitleseparator: '-'
+dropdown: true
+jquery: true

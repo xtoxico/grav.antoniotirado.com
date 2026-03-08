@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  grav:
+    image: lscr.io/linuxserver/grav:latest
+    container_name: grav-cms
+    restart: unless-stopped
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Europe/Madrid
+    networks:
+      - proxy_network
+    volumes:
+      - ./config:/config
+    labels:
+      - "traefik.enable=true"
+      # Regla para ambos dominios
+      - "traefik.http.routers.grav.rule=Host(`www.antoniotirado.com`)"
+      - "traefik.http.routers.grav.entrypoints=websecure"
+      - "traefik.http.routers.grav.tls=true"
+      # ¡IMPORTANTE! He cambiado 'myresolver' por 'letsencrypt' para que coincida con tu traefik.yml
+      - "traefik.http.routers.grav.tls.certresolver=letsencrypt"
+      - "traefik.http.services.grav.loadbalancer.server.port=80"
+
+networks:
+  proxy_network:
+    external: true

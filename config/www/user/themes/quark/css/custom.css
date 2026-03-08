@@ -1,0 +1,28 @@
+/* Estilo para el footer de Antonio Tirado */
+#footer {
+    padding: 3rem 0;
+    color: #50596c;
+}
+
+#footer hr {
+    max-width: 100px;
+    margin: 1.5rem auto;
+    border-top: .05rem solid #dadee4;
+}
+
+/* Estilo para los iconos del plugin */
+.social-footer-icons a {
+    font-size: 1.5rem;
+    margin: 0 10px;
+    color: #50596c;
+    transition: color 0.3s ease;
+    text-decoration: none;
+}
+
+.social-footer-icons a:hover {
+    color: #e67e22; /* El color naranja de tu logo */
+}
+
+.pulse {
+    color: #e91e63;
+}
