@@ -1,0 +1,1 @@
+cp ~/.gemini/antigravity/brain/4401dda0-dda7-45b7-becd-237a54b2df93/adguard_router_setup_1773042771980.png /home/xtoxico/dockers/antoniotirado.com/config/www/user/pages/04.inquietudes/adguard-home-ubiquiti-traefik/cover.png

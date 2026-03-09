@@ -1,5 +1,6 @@
 ---
 title: Inquietudes
+show_sidebar: true
 content:
     items: '@self.children'
     limit: 5
