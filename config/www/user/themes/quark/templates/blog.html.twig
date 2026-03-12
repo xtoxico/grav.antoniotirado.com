@@ -33,11 +33,53 @@
         {% embed 'partials/layout.html.twig' with {blog: page} %}
             {% block item %}
 
-                <div class="bricklayer">
+                <!-- Botones de Vista (Grid / Lista) -->
+                <div class="text-right mb-2" id="blog-view-toggle" style="margin-bottom: 2rem;">
+                    <button class="btn active" id="btn-grid" title="Vista Tarjetas" style="padding: 0.4rem 0.8rem; background: #428bca; color: white; border-radius: 4px; border: 1px solid #428bca;"><i class="fa fa-th-large"></i> Tarjetas</button>
+                    <button class="btn" id="btn-list" title="Vista Lista" style="padding: 0.4rem 0.8rem; background: transparent; color: #888; border-radius: 4px; border: 1px solid #ddd; margin-left: 0.5rem;"><i class="fa fa-list"></i> Lista</button>
+                </div>
+
+                <!-- Contenedor original = Tarjetas (Grid) -->
+                <div class="bricklayer" id="blog-grid-view">
                 {% for child in collection %}
                     {% include 'partials/blog-list-item.html.twig' with {blog: page, page: child} %}
                 {% endfor %}
                 </div>
+
+                <!-- Contenedor nuevo = Lista (Tabla) -->
+                <table class="blog-list-table" id="blog-list-view" style="display: none; width: 100%; border-collapse: separate; border-spacing: 0 1rem; margin-bottom: 2rem;">
+                    <tbody>
+                    {% for child in collection %}
+                        <tr class="blog-list-row" style="background: #fff; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.03); transition: transform 0.2s, box-shadow 0.2s;">
+                            <!-- Fecha -->
+                            <td class="blog-list-date" style="padding: 1.2rem; width: 130px; color: #888; font-size: 0.85rem; font-weight: 500; border-top-left-radius: 8px; border-bottom-left-radius: 8px;">
+                                {% if child.date %}
+                                    {{ child.date|date(system.pages.dateformat.short ?: 'd M Y') }}
+                                {% endif %}
+                            </td>
+                            <!-- Título e Icono -->
+                            <td class="blog-list-title" style="padding: 1.2rem; vertical-align: middle;">
+                                <h5 style="margin: 0; font-size: 1.1rem; font-weight: 600;">
+                                    <a href="{{ child.url }}" style="color: #333; text-decoration: none;">
+                                        {% if child.header.icon %}<i class="fa fa-{{ child.header.icon }}"></i> {% endif %}
+                                        {{ child.title }}
+                                    </a>
+                                </h5>
+                            </td>
+                            <!-- Etiquetas (Tags) -->
+                            <td class="blog-list-tags" style="padding: 1.2rem; text-align: right; vertical-align: middle; border-top-right-radius: 8px; border-bottom-right-radius: 8px;">
+                                {% if child.taxonomy.tag %}
+                                    <span class="tags">
+                                        {% for tag in child.taxonomy.tag|slice(0, 3) %}
+                                            <a href="{{ blog.url|rtrim('/') }}/tag{{ config.system.param_sep }}{{ tag }}" class="label label-rounded" style="font-size: 0.7rem; background: rgba(66, 139, 202, 0.1); color: #428bca; padding: 0.3em 0.8em; border-radius: 12px; margin-left: 0.2rem; display: inline-block;">{{ tag }}</a>
+                                        {% endfor %}
+                                    </span>
+                                {% endif %}
+                            </td>
+                        </tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
 
                 {% if show_pagination and config.plugins.pagination.enabled and collection.params.pagination %}
                     <div id="listing-footer">
@@ -56,6 +98,47 @@
     <script>
         //Bricklayer
         var bricklayer = new Bricklayer(document.querySelector('.bricklayer'))
+
+        // Toggle Grid/List Logic
+        document.addEventListener('DOMContentLoaded', function() {
+            var btnGrid = document.getElementById('btn-grid');
+            var btnList = document.getElementById('btn-list');
+            var gridView = document.getElementById('blog-grid-view');
+            var listView = document.getElementById('blog-list-view');
+
+            // Set active state styling
+            function setActiveBtn(activeBtn, inactiveBtn) {
+                activeBtn.style.background = '#428bca';
+                activeBtn.style.color = 'white';
+                activeBtn.style.borderColor = '#428bca';
+                
+                inactiveBtn.style.background = 'transparent';
+                inactiveBtn.style.color = '#888';
+                inactiveBtn.style.borderColor = '#ddd';
+            }
+
+            function setView(viewMode) {
+                if (viewMode === 'list') {
+                    gridView.style.display = 'none';
+                    listView.style.display = 'table';
+                    setActiveBtn(btnList, btnGrid);
+                    localStorage.setItem('blog_view_mode', 'list');
+                } else {
+                    gridView.style.display = 'block';
+                    listView.style.display = 'none';
+                    setActiveBtn(btnGrid, btnList);
+                    localStorage.setItem('blog_view_mode', 'grid');
+                }
+            }
+
+            // Chequeamos el LS
+            var savedMode = localStorage.getItem('blog_view_mode') || 'grid';
+            setView(savedMode);
+
+            // Listeners
+            btnGrid.addEventListener('click', function() { setView('grid'); });
+            btnList.addEventListener('click', function() { setView('list'); });
+        });
     </script>
 {% endblock %}
 

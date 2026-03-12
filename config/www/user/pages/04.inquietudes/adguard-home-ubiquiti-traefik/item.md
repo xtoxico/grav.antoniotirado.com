@@ -1,6 +1,6 @@
 ---
 title: 'Instalación de AdGuard Home: Docker, Traefik y Ubiquiti Edge Router'
-date: '09-03-2026 08:00'
+date: '14-02-2026 11:00'
 taxonomy:
     category:
         - Inquietudes
@@ -21,7 +21,7 @@ La seguridad y el control de lo que se navega en nuestra red doméstica es funda
 
 Aprovechando nuestro servidor con **Docker y Traefik**, y un router **Ubiquiti Edge Router**, hoy vamos a montar una solución robusta y profesional para gestionar los DNS de toda la red desde un único punto.
 
-![AdGuard Home y Ubiquiti Setup](cover.png?resize=800)
+
 
 ---
 

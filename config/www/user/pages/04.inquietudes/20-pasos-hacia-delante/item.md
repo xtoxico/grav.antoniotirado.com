@@ -1,6 +1,6 @@
 ---
 title: '20 Pasos hacia delante (Jorge Bucay)'
-date: '08-03-2026 22:00'
+date: '08-02-2026 10:30'
 taxonomy:
     category:
         - Inquietudes
@@ -13,8 +13,6 @@ sitemap:
 ---
 
 ## 20 Pasos hacia delante - Jorge Bucay
-
-![Portada del libro](cover.jpg?resize=300)
 
 En esta ocasión, me gustaría compartir una breve reflexión sobre un libro que propone un profundo viaje de autodescubrimiento: **"20 Pasos hacia delante"** del reconocido psicoterapeuta y escritor **Jorge Bucay**.
 
@@ -53,3 +51,6 @@ Aunque cada capítulo plantea una reflexión profunda, podemos destacar la esenc
 20. **No dudes del resultado final:** Confiar en el proceso y en nuestra capacidad transformadora.
 
 En resumen, *20 Pasos hacia delante* es una invitación honesta a dejar de depender de otros y recuperar las riendas de nuestra propia historia, aceptando el gran desafío de convertirnos en la persona que verdaderamente queremos y podemos ser.
+
+
+![Portada del libro](cover.jpg?resize=300)

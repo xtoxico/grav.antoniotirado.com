@@ -1,6 +1,6 @@
 ---
 title: 'Corpus Estratificado en IA: Qué es, cómo usarlo y cómo construirlo'
-date: '09-03-2026 10:00'
+date: '01-02-2026 17:00'
 taxonomy:
     category:
         - Inquietudes

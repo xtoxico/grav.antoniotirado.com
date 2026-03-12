@@ -1,6 +1,6 @@
 ---
 title: 'Los 7 hábitos de la gente altamente efectiva (Stephen Covey)'
-date: '08-03-2026 22:30'
+date: '01-03-2026 10:00'
 taxonomy:
     category:
         - Inquietudes
@@ -13,7 +13,6 @@ sitemap:
 ---
 
 ## Los 7 hábitos de la gente altamente efectiva - Stephen Covey
-![Portada del libro](cover.jpg?resize=300)
 
 A continuación, resumo uno de los libros más influyentes en el ámbito del liderazgo y el desarrollo personal. **"Los 7 hábitos de la gente altamente efectiva"** de **Stephen R. Covey** no trata sobre trucos rápidos para el éxito, sino de desarrollar un carácter basado en principios atemporales como la integridad, la honestidad y la dignidad humana.
 
@@ -44,3 +43,6 @@ La obra divide el progreso personal en tres fases clave:
 **Renovación (Mejora Continua):**
 
 7.  **Afilar la sierra:** Es preservar y mejorar el mayor recurso que tienes: tú mismo. Abarca la auto-renovación regular y equilibrada en las cuatro dimensiones de nuestra naturaleza: física (ejercicio, nutrición), mental (lectura, estudio), socio-emocional (servicio, relaciones) y espiritual (clarificación de valores, meditación).
+
+![Portada del libro](cover.jpg?resize=300)
+

@@ -26,3 +26,77 @@
 .pulse {
     color: #e91e63;
 }
+
+/* =========================================
+   ESTILOS PREMIUM PARA TARJETAS DE BLOG
+========================================= */
+
+/* Transición suave y aspecto inicial de las tarjetas */
+.blog-listing .card {
+    border-radius: 12px;
+    border: 1px solid rgba(0,0,0,0.05);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    overflow: hidden; /* Para que la imagen respete el borde */
+    margin-bottom: 2rem;
+}
+
+/* Efecto hover: Levantar la tarjeta y sombra suave (Glassmorphism sutil) */
+.blog-listing .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+/* =========================================
+   CORRECCIÓN DE JERARQUÍA TIPOGRÁFICA
+========================================= */
+
+/* El título principal de la tarjeta es un h5 (.card-title h5). 
+   Debemos forzar que el contenido del resumen (.card-body) nunca lo supere */
+.blog-listing .card .card-body h1,
+.blog-listing .card .card-body h2,
+.blog-listing .card .card-body h3,
+.blog-listing .card .card-body h4 {
+    font-size: 1.1rem !important; /* Más pequeño que el h5 del título central */
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+    margin-top: 1rem !important;
+    margin-bottom: 0.5rem !important;
+    color: #444 !important; /* Letra un poco más tenue para no quitar protagonismo */
+}
+
+/* Estilo del texto normal del resumen para hacerlo más legible y elegante */
+.blog-listing .card .card-body p {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* =========================================
+   MEJORA DE ETIQUETAS (TAGS) Y METADATOS
+========================================= */
+
+/* Mayor separación y respiración en el footer de la tarjeta donde van los tags */
+.blog-listing .card .card-footer {
+    padding: 1rem 1.5rem 1.5rem 1.5rem;
+    border-top: none; /* Aspecto más limpio sin la línea dura */
+    background: transparent;
+}
+
+/* Estilo tipo 'píldora' moderna para los tags */
+.blog-listing .card .label {
+    border-radius: 20px;
+    padding: 0.4em 0.8em;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background-color: rgba(66, 139, 202, 0.1); /* Azul sutil de fondo */
+    color: #428bca; /* Azul puro en el texto */
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.blog-listing .card .label:hover {
+    background-color: #428bca;
+    color: #fff;
+}

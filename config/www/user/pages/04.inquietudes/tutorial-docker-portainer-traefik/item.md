@@ -1,6 +1,6 @@
 ---
 title: 'Servidor Self-Hosted Definitivo: Ubuntu 24.04, Docker, Portainer y Traefik'
-date: '08-03-2026 23:00'
+date: '28-02-2026 12:00'
 taxonomy:
     category:
         - Inquietudes

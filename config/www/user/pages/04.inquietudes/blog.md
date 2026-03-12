@@ -3,11 +3,10 @@ title: Inquietudes
 show_sidebar: true
 content:
     items: '@self.children'
-    limit: 5
+    limit: 100
     order:
         by: date
         dir: desc
-    pagination: true
 ---
 
 # Inquietudes
